@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36126733/README.md)
 # Laboratorio: Microsoft Clarity en una página web
 
 Sitio académico de práctica: una tienda ficticia (**TechStore Práctica**) publicada en GitHub Pages y monitoreada con Microsoft Clarity.
